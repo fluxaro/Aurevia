@@ -1,0 +1,136 @@
+.no-results {
+  text-align: center;
+  padding: 64px 24px;
+  border: 1px dashed var(--border);
+  border-radius: 8px;
+  margin-top: 48px;
+}
+
+.no-results p {
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--text-primary);
+  margin-bottom: 8px;
+}
+
+.no-results span {
+  font-size: 14px;
+  color: var(--text-muted);
+}
+
+.property-card {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  overflow: hidden;
+  transition: border-color var(--transition);
+}
+
+.property-card:hover {
+  border-color: var(--text-primary);
+}
+
+.property-img {
+  position: relative;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+}
+
+.property-img img {
+  transition: transform 300ms ease-out;
+}
+
+.property-card:hover .property-img img {
+  transform: scale(1.03);
+}
+
+.property-badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  font-size: 12px;
+  font-weight: 500;
+  padding: 4px 10px;
+  border-radius: 4px;
+}
+
+.property-badge.sale {
+  background: #f0fdf4;
+  color: #16a34a;
+}
+
+.property-badge.rent {
+  background: #fff7ed;
+  color: #d97706;
+}
+
+.property-body {
+  padding: 20px;
+}
+
+.property-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.property-header h4 {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin: 0;
+  line-height: 1.4;
+}
+
+.fav-btn {
+  background: transparent;
+  color: var(--text-muted);
+  padding: 4px;
+  font-size: 16px;
+  flex-shrink: 0;
+}
+
+.fav-btn:hover,
+.fav-btn.active {
+  color: #ef4444;
+  background: transparent;
+}
+
+.property-location {
+  font-size: 13px;
+  color: var(--text-muted);
+  margin-bottom: 16px;
+}
+
+.property-location i {
+  margin-right: 4px;
+}
+
+.property-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 16px;
+  border-top: 1px solid var(--border);
+}
+
+.property-price strong {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.property-price span {
+  font-size: 13px;
+  color: var(--text-muted);
+  margin-left: 2px;
+}
+
+.property-type {
+  font-size: 12px;
+  color: var(--text-muted);
+  background: var(--surface);
+  padding: 4px 10px;
+  border-radius: 4px;
+}
